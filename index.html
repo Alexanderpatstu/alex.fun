@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alex.fun - Games Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">alex.fun</h1>
+        <p class="subtitle">Fun games to play</p>
+        
+        <div class="games-grid">
+            <button class="game-btn" onclick="startGame('wordle')">
+                <div class="game-icon">🎯</div>
+                <h2>Wordle</h2>
+                <p>Guess the word in 6 tries</p>
+            </button>
+            
+            <button class="game-btn" onclick="startGame('snake')">
+                <div class="game-icon">🐍</div>
+                <h2>Snake</h2>
+                <p>Classic arcade game</p>
+            </button>
+            
+            <button class="game-btn" onclick="startGame('2048')">
+                <div class="game-icon">🧩</div>
+                <h2>2048</h2>
+                <p>Merge tiles to win</p>
+            </button>
+        </div>
+    </div>
+
+    <!-- Game Modal -->
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeGame()">&times;</span>
+            <div id="gameContainer"></div>
+        </div>
+    </div>
+
+    <script src="games.js"></script>
+</body>
+</html>
